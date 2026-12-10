@@ -2,7 +2,7 @@
 
 Günlük harcamalarını kategoriye göre kaydedip aylık toplamlarını ve kategori dağılımını gösteren bir web uygulaması. React ve Vite ile geliştirildi. Veriler tarayıcının LocalStorage alanında saklanır; sunucu ya da hesap gerekmez.
 
-**Canlı demo:** [canlı link buraya]
+**Canlı demo:** https://yasir2519.github.io/harcama-takipcisi/
 
 ![Uygulama ekran görüntüsü](docs/ekran-goruntusu.png)
 
